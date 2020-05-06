@@ -1,7 +1,7 @@
 # What?
 
 > Strategy without tactics is the slowest route to victory. Tactics without strategy are the noise before defeat.
-Sun Tzu 
+**Sun Tzu** 
 
 ### Thoughts
 
