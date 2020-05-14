@@ -18,6 +18,8 @@
 - Plugin support? Unsure
 - Storage format? Unsure
 - Compatibility with `org-mode`? Unsure
+- Follow this [thread](https://lobste.rs/s/ka2diu/tools_practices_manage_deeply_nested)
+- And this [thread](https://lobste.rs/s/7catij/how_do_you_take_notes_organize_your)
 
 ### Non-goals
 
